@@ -1,0 +1,126 @@
+{
+  "dataset_rows": 7043,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "positive_churn_rate": 0.2155,
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "n_estimators": 120,
+    "subsample": 0.85
+  },
+  "best_cv_roc_auc": 0.8809,
+  "recall_gain_over_baseline_xgb": 0.2105,
+  "models": {
+    "Logistic Regression (Baseline)": {
+      "recall": 0.523,
+      "precision": 0.657,
+      "f1": 0.5824,
+      "roc_auc": 0.8703,
+      "pr_auc": 0.6593,
+      "confusion_matrix": [
+        [
+          1022,
+          83
+        ],
+        [
+          145,
+          159
+        ]
+      ]
+    },
+    "Random Forest": {
+      "recall": 0.4638,
+      "precision": 0.7015,
+      "f1": 0.5584,
+      "roc_auc": 0.8631,
+      "pr_auc": 0.6545,
+      "confusion_matrix": [
+        [
+          1045,
+          60
+        ],
+        [
+          163,
+          141
+        ]
+      ]
+    },
+    "XGBoost (No SMOTE)": {
+      "recall": 0.5362,
+      "precision": 0.652,
+      "f1": 0.5884,
+      "roc_auc": 0.869,
+      "pr_auc": 0.6586,
+      "confusion_matrix": [
+        [
+          1018,
+          87
+        ],
+        [
+          141,
+          163
+        ]
+      ]
+    },
+    "XGBoost + SMOTE (GridSearchCV)": {
+      "recall": 0.7467,
+      "precision": 0.5392,
+      "f1": 0.6262,
+      "roc_auc": 0.8654,
+      "pr_auc": 0.6528,
+      "confusion_matrix": [
+        [
+          911,
+          194
+        ],
+        [
+          77,
+          227
+        ]
+      ]
+    }
+  },
+  "top_features": [
+    {
+      "feature": "contract_type_Month-to-month",
+      "importance": 0.7052
+    },
+    {
+      "feature": "payment_method_Electronic check",
+      "importance": 0.044
+    },
+    {
+      "feature": "support_tickets_90d",
+      "importance": 0.0427
+    },
+    {
+      "feature": "late_payments_12m",
+      "importance": 0.0363
+    },
+    {
+      "feature": "login_days_30d",
+      "importance": 0.0317
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.0237
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 0.0215
+    },
+    {
+      "feature": "usage_drop_pct",
+      "importance": 0.0212
+    },
+    {
+      "feature": "payment_method_Auto-pay",
+      "importance": 0.0163
+    },
+    {
+      "feature": "contract_type_Two year",
+      "importance": 0.0116
+    }
+  ]
+}
